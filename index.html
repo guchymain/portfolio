@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="/src/output.css">
+</head>
+
+<body class="bg-slate-950 text-white">
+<div class=" relative bg-[url(/images/guch2.jpg.jpeg)] h-screen bg-cover bg-center bg-no-repeat">
+<div class="absolute inset-0 bg-black/70"></div>
+<!-- NAVBAR -->
+<div class="relative z-10 ">
+<nav class="fixed w-full bg-slate-900/80 backdrop-blur border-b border-slate-800">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <img class="rounded-[100px] w-10 h-10" src="/images/1.jpeg" alt="">
+    <ul class="hidden md:flex gap-6">
+      <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+      <li><a href="#skills" class="hover:text-cyan-400">Skills</a></li>
+      <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
+      <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center text-center px-6">
+  <div>
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+      Mann Guchyak Josiah
+    </h1>
+    <h2 class="text-xl md:text-2xl text-cyan-400 mb-6">
+      Electrical Engineer / Full-Stack Developer
+    </h2>
+    <p class="max-w-xl mx-auto text-slate-300 mb-8">
+      I design intelligent engineering and software solutions combining electrical systems,
+      embedded automation, and scalable full-stack platforms. My goal is to build smart,
+      efficient, and future-ready technologies.
+    </p>
+    <a href="#projects"
+       class="bg-cyan-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-cyan-300">
+       View My Work
+    </a>
+  </div>
+</section>
+</div>
+</div>
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold text-cyan-400 mb-6">About Me</h2>
+  <p class="text-slate-300 leading-7">
+    I am an Electrical and Electronics Engineer with strong expertise in both computer hardware 
+    and software. I combine engineering, automation, and software development to build real-world 
+    solutions. My experience includes embedded systems, renewable energy, IoT, smart agriculture, 
+    and full-stack web development. I also have practical exposure in construction measurement, 
+    valuation, and technical project execution.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="bg-slate-900 py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-10">Skills</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold mb-2">Electrical Systems</h3>
+        <p class="text-slate-300">Solar, control systems, automation, power distribution.</p>
+      </div>
+
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold mb-2">Full-Stack Development</h3>
+        <p class="text-slate-300">HTML, CSS, Tailwind, Flask, APIs, responsive design.</p>
+      </div>
+
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold mb-2">Embedded & IoT</h3>
+        <p class="text-slate-300">Microcontrollers, sensors, automation systems.</p>
+      </div>
+
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold mb-2">Computer Hardware</h3>
+        <p class="text-slate-300">Troubleshooting, networking, system setup.</p>
+      </div>
+
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold mb-2">Automation</h3>
+        <p class="text-slate-300">Smart security, irrigation, control logic.</p>
+      </div>
+
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold mb-2">Engineering Tools</h3>
+        <p class="text-slate-300">Measurement, BOQ, valuation, project execution.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-cyan-400 mb-10">Projects</h2>
+
+  <div class="grid md:grid-cols-2 gap-10">
+
+    <div class="bg-slate-900 p-6 rounded-xl">
+      <h3 class="text-xl font-semibold">Solar-Powered Smart Irrigation</h3>
+      <p class="text-slate-300 mt-2">
+        Automated irrigation system powered by solar energy with IoT monitoring 
+        and remote control.
+      </p>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl">
+      <h3 class="text-xl font-semibold">Smart Security & Surveillance</h3>
+      <p class="text-slate-300 mt-2">
+        AI-based perimeter security with motion detection, alerts, and automation.
+      </p>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl">
+      <h3 class="text-xl font-semibold">JobConnect Platform</h3>
+      <p class="text-slate-300 mt-2">
+        A freelancer marketplace with matching, chat, and secure payment system.
+      </p>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl">
+      <h3 class="text-xl font-semibold">Book Recommendation Tracker</h3>
+      <p class="text-slate-300 mt-2">
+        Flask application for managing books, ratings, and API-based suggestions.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact" class="bg-slate-900 py-20 px-6 text-center">
+  <h2 class="text-3xl font-bold text-cyan-400 mb-6">Contact</h2>
+
+  <a href="mailto:guchyakmann@gmail.com"><p class="text-slate-400">Email: guchyakmann@gmail.com</p></a>
+  <p class="text-slate-400">Phone: +234 8116794710</p>
+  <p class="text-slate-400">Telegram: @GuchyM</p>
+  <a href="https://github.com/guchymain"><p class="text-slate-400">GitHub: /guchymain</p></a>
+</footer>
+
+
+
+</body>
+</html>
